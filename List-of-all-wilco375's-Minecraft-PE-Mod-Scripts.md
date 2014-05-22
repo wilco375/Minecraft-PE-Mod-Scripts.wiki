@@ -1,0 +1,14 @@
+Portable Hole Mod - Thaumcraft 3
+http://www.minecraftforum.net/topic/2630752-modpe-script-thaumcraft-portable-hole-in-minecraft-pe/#entry31073263
+
+Magic Mirror Mod - Legendary Gear Mod - Hexxit
+http://www.minecraftforum.net/topic/2633296-modpe-script-legendary-gear-mods-magic-mirror-also-in-hexxit-in-minecraft-pe/#entry31097821
+
+/craft and /furnace command
+http://www.minecraftforum.net/topic/2635483-modpe-script-craft-and-furnace-command/#entry31118335
+
+Long Fall Boots Mod - Portal Gun Mod - Portal - Portal 2
+http://www.minecraftforum.net/topic/2658799-modpe-script-portal-long-fall-boots-in-minecraft-pe/#entry31346764
+
+Rubbish Bin Mod
+http://www.minecraftforum.net/topic/2674934-modpe-script-trash-can-mod-v08/
