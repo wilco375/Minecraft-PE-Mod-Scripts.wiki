@@ -15,3 +15,6 @@ http://www.minecraftforum.net/topic/2674934-modpe-script-trash-can-mod-v08/
 
 Tape Measure Mod
 http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-you-the-distance-between-the-2-blocks-you-selected-in-an-x-y-z-and-absolute-distance/
+
+Ethereal Glass Mod - Extra Utilities
+http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-utilities-walk-through-this-glass-while-other-mobs-cant/
