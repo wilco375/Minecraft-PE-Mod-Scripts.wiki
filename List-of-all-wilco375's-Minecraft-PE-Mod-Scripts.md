@@ -18,6 +18,3 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 
 Ethereal Glass Mod - Extra Utilities
 http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-utilities-walk-through-this-glass-while-other-mobs-cant/
-
-Miner's Dream - Orespawn
-http://www.minecraftforum.net/topic/2693168-modpe-script-miners-dream-orespawn-mod-mining-has-never-been-this-easy/
