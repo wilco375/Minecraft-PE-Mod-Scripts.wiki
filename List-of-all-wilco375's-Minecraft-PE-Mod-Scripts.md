@@ -18,3 +18,6 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 
 Ethereal Glass Mod - Extra Utilities
 http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-utilities-walk-through-this-glass-while-other-mobs-cant/
+
+Uber Miner Mod
+http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
