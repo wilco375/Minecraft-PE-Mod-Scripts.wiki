@@ -22,5 +22,8 @@ http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-ut
 Ultra Miner Mod
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
+Block Crate Mod
+http://www.minecraftforum.net/topic/2702123-modpe-script-block-crate-mod-move-blocls-and-chestswith-stuff-in-it-in-two-clicks/
+
 Exploding Ores Mod
 http://www.minecraftforum.net/topic/2705669-modpe-script-exploding-ores-mod-extra-survival-challenge-a-chance-that-a-ore-explodes-when-you-mine-it/
