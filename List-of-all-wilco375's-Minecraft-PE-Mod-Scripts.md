@@ -19,5 +19,8 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 Ethereal Glass Mod - Extra Utilities
 http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-utilities-walk-through-this-glass-while-other-mobs-cant/
 
-Uber Miner Mod
+Ultra Miner Mod
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
+
+Exploding Ores Mod
+http://www.minecraftforum.net/topic/2705669-modpe-script-exploding-ores-mod-extra-survival-challenge-a-chance-that-a-ore-explodes-when-you-mine-it/
