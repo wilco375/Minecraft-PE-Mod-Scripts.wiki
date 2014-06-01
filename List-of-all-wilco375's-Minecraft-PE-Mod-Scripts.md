@@ -8,7 +8,7 @@ http://www.minecraftforum.net/topic/2633296-modpe-script-legendary-gear-mods-mag
 http://www.minecraftforum.net/topic/2635483-modpe-script-craft-and-furnace-command/#entry31118335
 
 Long Fall Boots Mod & Light Bridge Mod - Portal Gun Mod - Portal - Portal 2
-http://www.minecraftforum.net/topic/2658799-modpe-script-portal-long-fall-boots-in-minecraft-pe/#entry31346764
+http://www.minecraftforum.net/topic/2658799-modpe-script-portal-long-fall-boots-and-light-bridge-2-seperate-mods-in-minecraft-pe/#entry31346764
 
 Rubbish Bin Mod
 http://www.minecraftforum.net/topic/2674934-modpe-script-trash-can-mod-v08/
