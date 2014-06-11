@@ -10,7 +10,7 @@ http://www.minecraftforum.net/topic/2635483-modpe-script-craft-and-furnace-comma
 Long Fall Boots Mod & Light Bridge Mod - Portal Gun Mod - Portal - Portal 2
 http://www.minecraftforum.net/topic/2658799-modpe-script-portal-long-fall-boots-and-light-bridge-2-seperate-mods-in-minecraft-pe/#entry31346764
 
-Rubbish Bin Mod
+Trash Can Mod
 http://www.minecraftforum.net/topic/2674934-modpe-script-trash-can-mod-v08/
 
 Tape Measure Mod
@@ -27,3 +27,9 @@ http://www.minecraftforum.net/topic/2702123-modpe-script-block-crate-mod-move-bl
 
 Exploding Ores Mod
 http://www.minecraftforum.net/topic/2705669-modpe-script-exploding-ores-mod-extra-survival-challenge-a-chance-that-a-ore-explodes-when-you-mine-it/
+
+Elevator Block Mod
+http://www.minecraftforum.net/topic/2716265-modpe-script-elevator-block-mod/
+
+Upgradable tools mod (0.2 beta)
+http://www.minecraftforum.net/topic/2716265-modpe-script1000-downloads-elevator-block-mod/
