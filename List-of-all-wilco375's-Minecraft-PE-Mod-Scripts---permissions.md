@@ -1,42 +1,56 @@
 ### My Mods
 **Portable Hole Mod - Thaumcraft 3**
+
 http://www.minecraftforum.net/topic/2630752-modpe-script-thaumcraft-portable-hole-in-minecraft-pe/#entry31073263
 
 **Magic Mirror Mod - Legendary Gear Mod - Hexxit**
+
 http://www.minecraftforum.net/topic/2633296-modpe-script-legendary-gear-mods-magic-mirror-also-in-hexxit-in-minecraft-pe/#entry31097821
 
 **/craft and /furnace command**
+
 http://www.minecraftforum.net/topic/2635483-modpe-script-craft-and-furnace-command/#entry31118335
 
 **Long Fall Boots Mod & Light Bridge Mod - Portal Gun Mod - Portal - Portal 2**
+
 http://www.minecraftforum.net/topic/2658799-modpe-script-portal-long-fall-boots-and-light-bridge-2-seperate-mods-in-minecraft-pe/#entry31346764
 
 **Trash Can Mod**
+
 http://www.minecraftforum.net/topic/2674934-modpe-script-trash-can-mod-v08/
 
 **Tape Measure Mod**
+
 http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-you-the-distance-between-the-2-blocks-you-selected-in-an-x-y-z-and-absolute-distance/
 
 **Ethereal Glass Mod - Extra Utilities**
+
 http://www.minecraftforum.net/topic/2683913-modpe-script-ethereal-glass-extra-utilities-walk-through-this-glass-while-other-mobs-cant/
 
 **Ultra Miner Mod**
+
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
 **Block Crate Mod**
+
 http://www.minecraftforum.net/topic/2702123-modpe-script-block-crate-mod-move-blocls-and-chestswith-stuff-in-it-in-two-clicks/
 
 **Exploding Ores Mod**
+
 http://www.minecraftforum.net/topic/2705669-modpe-script-exploding-ores-mod-extra-survival-challenge-a-chance-that-a-ore-explodes-when-you-mine-it/
 
 **Elevator Block Mod**
+
 http://www.minecraftforum.net/topic/2716265-modpe-script-elevator-block-mod/
 
 **Upgradable tools mod (0.2 beta)**
+
 http://www.minecraftforum.net/topic/2716265-modpe-script1000-downloads-elevator-block-mod/
 
 ### Permissions
 **For coders**
+
 You can use (parts of) my mods for your own mods in your own mod, as long as you give me credit in the mod script itself and on the forum post of the mod
 **For modpacks and other stuff**
+
 You're free to add my mods to your modded survival serie (on YouTube or something like that) or modpack, as long as I get credit for it.
