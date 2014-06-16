@@ -51,6 +51,7 @@ http://www.minecraftforum.net/topic/2716265-modpe-script1000-downloads-elevator-
 **For coders**
 
 You can use (parts of) my mods for your own mods in your own mod, as long as you give me credit in the mod script itself and on the forum post of the mod
+
 **For modpacks and other stuff**
 
 You're free to add my mods to your modded survival serie (on YouTube or something like that) or modpack, as long as I get credit for it.
