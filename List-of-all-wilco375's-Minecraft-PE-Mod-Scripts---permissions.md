@@ -43,9 +43,9 @@ http://www.minecraftforum.net/topic/2705669-modpe-script-exploding-ores-mod-extr
 
 http://www.minecraftforum.net/topic/2716265-modpe-script-elevator-block-mod/
 
-**Upgradable tools mod (0.2 beta)**
+**Upgradable tools mod**
 
-http://www.minecraftforum.net/topic/2716265-modpe-script1000-downloads-elevator-block-mod/
+http://www.minecraftforum.net/topic/2784215-modpe-script1000-code-linesmod-wiki-upgradable-tools-mod-adds-in-25-upgrades-for-your-tools-such-as-auto-smelt-excavator-and-much-more/
 
 ### Permissions
 **For coders**
