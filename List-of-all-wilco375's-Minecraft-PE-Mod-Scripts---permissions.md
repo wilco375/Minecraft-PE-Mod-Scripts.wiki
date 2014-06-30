@@ -1,4 +1,6 @@
 ### My Mods
+**0.8.0/0.8.1**
+
 **Portable Hole Mod - Thaumcraft 3**
 
 http://www.minecraftforum.net/topic/2630752-modpe-script-thaumcraft-portable-hole-in-minecraft-pe/#entry31073263
@@ -46,6 +48,9 @@ http://www.minecraftforum.net/topic/2716265-modpe-script-elevator-block-mod/
 **Upgradable tools mod**
 
 http://www.minecraftforum.net/topic/2784215-modpe-script1000-code-linesmod-wiki-upgradable-tools-mod-adds-in-25-upgrades-for-your-tools-such-as-auto-smelt-excavator-and-much-more/
+
+**0.9.0**
+Coming soon
 
 ### Permissions
 **For coders**
