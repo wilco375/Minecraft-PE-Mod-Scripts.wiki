@@ -53,11 +53,16 @@ http://www.minecraftforum.net/topic/2784215-modpe-script1000-code-linesmod-wiki-
 
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2135537-modpe-script-bedrock-flattener-mod-will-flatten
 
+
 **0.9.0**
 
 **Tape Measure Mod**
 
 http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-you-the-distance-between-the-2-blocks-you-selected-in-an-x-y-z-and-absolute-distance/
+
+**Ultra Miner Mod**
+
+http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
 ### Permissions
 **For coders**
