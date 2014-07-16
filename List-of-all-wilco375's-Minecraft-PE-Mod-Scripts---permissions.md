@@ -65,6 +65,9 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
 ### Permissions
+**For youtubers**
+Please use the adf.ly link as download link and don't upload the mod file yourself or use your own adf.ly (or other url shortener) link.
+
 **For coders**
 
 You can use (parts of) my mods for your own mods in your own mod, as long as you give me credit in the mod script itself and on the forum post of the mod
