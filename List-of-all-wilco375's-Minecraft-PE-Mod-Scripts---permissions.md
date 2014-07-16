@@ -66,6 +66,7 @@ http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instant
 
 ### Permissions
 **For youtubers**
+
 Please use the adf.ly link as download link and don't upload the mod file yourself or use your own adf.ly (or other url shortener) link.
 
 **For coders**
