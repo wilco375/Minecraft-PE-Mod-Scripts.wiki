@@ -64,6 +64,11 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
+**Jetpack Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2197030-modpe-script-jetpack-mod-with-creative-like
+
+
 ### Permissions
 **For youtubers**
 
@@ -76,3 +81,6 @@ You can use (parts of) my mods for your own mods in your own mod, as long as you
 **For modpacks and other stuff**
 
 You're free to add my mods to your modded survival serie (on YouTube or something like that) or modpack, as long as I get credit for it.
+
+
+###How to install
