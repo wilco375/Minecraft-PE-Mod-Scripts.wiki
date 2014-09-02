@@ -68,6 +68,9 @@ http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instant
 
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2197030-modpe-script-jetpack-mod-with-creative-like
 
+**WEILA Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2202382-weila-what-am-i-looking-at-mod-shows-you-the-name
+
 
 ### Permissions
 **For youtubers**
