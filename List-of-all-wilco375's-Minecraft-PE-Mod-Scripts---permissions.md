@@ -71,6 +71,9 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/21
 **WAILA Mod**
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2202382-weila-what-am-i-looking-at-mod-shows-you-the-name
 
+**Colorable Leaves Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2204839-modpe-script-colorable-leaves-mod-create-all
+
 
 ### Permissions
 **For youtubers**
