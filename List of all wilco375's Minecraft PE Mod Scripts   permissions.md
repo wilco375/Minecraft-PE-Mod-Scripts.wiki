@@ -74,6 +74,9 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/22
 **Colorable Leaves Mod**
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2204839-modpe-script-colorable-leaves-mod-create-all
 
+**Smaller Combat Range Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2206986-modpe-script-smaller-combat-range-mod-makes
+
 
 ### Permissions
 **For youtubers**
