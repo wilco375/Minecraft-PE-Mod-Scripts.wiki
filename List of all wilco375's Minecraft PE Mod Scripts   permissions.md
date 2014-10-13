@@ -83,6 +83,9 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/22
 **NoMoreCreepers Mod**
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2211114-modpe-script-nomorecreepers-mod-prevents-creepers
 
+**Ultimate Survival Modpack**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2226079-modpack-v1-1-nightmares-update-ultimate-survival
+
 
 ### Permissions
 **For youtubers**
