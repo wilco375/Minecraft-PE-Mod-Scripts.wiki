@@ -53,6 +53,9 @@ http://www.minecraftforum.net/topic/2784215-modpe-script1000-code-linesmod-wiki-
 
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2135537-modpe-script-bedrock-flattener-mod-will-flatten
 
+**NoMoreCreepers Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2211114-modpe-script-nomorecreepers-mod-prevents-creepers
+
 
 **0.9.0**
 
@@ -76,6 +79,9 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/22
 
 **Smaller Combat Range Mod**
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2206986-modpe-script-smaller-combat-range-mod-makes
+
+**NoMoreCreepers Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2211114-modpe-script-nomorecreepers-mod-prevents-creepers
 
 
 ### Permissions
