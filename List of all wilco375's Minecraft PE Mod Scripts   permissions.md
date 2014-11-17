@@ -67,24 +67,41 @@ http://www.minecraftforum.net/topic/2686898-modpe-script-tape-measure-mod-tells-
 
 http://www.minecraftforum.net/topic/2696252-modpe-script-ultra-miner-mod-instantly-mine-a-huge-area/
 
+**EasyTorch Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2143495-modpe-script-easytorch-mod-easily-place-down
+
 **Jetpack Mod**
 
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2197030-modpe-script-jetpack-mod-with-creative-like
 
 **WAILA Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2202382-weila-what-am-i-looking-at-mod-shows-you-the-name
 
 **Colorable Leaves Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2204839-modpe-script-colorable-leaves-mod-create-all
 
 **Smaller Combat Range Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2206986-modpe-script-smaller-combat-range-mod-makes
 
 **NoMoreCreepers Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2211114-modpe-script-nomorecreepers-mod-prevents-creepers
 
 **Ultimate Survival Modpack**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2226079-modpack-v1-1-nightmares-update-ultimate-survival
+
+**Building & Mining Wand Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2260211-modpe-script-building-mining-wand-mod-mine-and
+
+**CCTV Security Camera Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2276048-modpe-script-1250-downloads-now-updated-to-v2-0
 
 
 ### Permissions
