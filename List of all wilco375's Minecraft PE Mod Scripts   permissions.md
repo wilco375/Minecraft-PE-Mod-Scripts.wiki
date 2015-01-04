@@ -104,6 +104,21 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/22
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2276048-modpe-script-1250-downloads-now-updated-to-v2-0
 
 
+**0.10**
+
+**CCTV Security Camera Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2276048-modpe-script-1250-downloads-now-updated-to-v2-0
+
+**Teleport Pad Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2297811-0-10-with-gui-v1-1-bug-fixed-teleport-pad-mod
+
+**Extra Ores Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2306621-0-10-xtraores-mod-adds-gunpowder-rainbow-and-bone
+
+
 ### Permissions
 **For youtubers**
 
