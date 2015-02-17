@@ -137,7 +137,7 @@ You're free to add my mods to your modded survival serie (on YouTube or somethin
 
 
 ###How to install
-1. Make sure your android device is rooted 
+1. If using Android Jelly Bean, make sure device is rooted.
 2. Download BlockLauncher from the Google Play Store 
 3. Make sure Minecraft is installed 
 4. Click the adf.ly download link, wait a couple of seconds and click "Skip ad" on the top right. 
