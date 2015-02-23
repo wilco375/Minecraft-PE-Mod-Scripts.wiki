@@ -121,6 +121,9 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/23
 **Alternate Furnace Power Mod**
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2320926-modpe-script-0-10-0-gui-alternate-furnace-power
 
+**Instant Structure Mod**
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2345292-modpe-script-0-10-gui-update-detection-38
+
 
 ### Permissions
 **For youtubers**
