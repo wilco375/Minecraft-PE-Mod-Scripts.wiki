@@ -119,10 +119,16 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/22
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2306621-0-10-xtraores-mod-adds-gunpowder-rainbow-and-bone
 
 **Alternate Furnace Power Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2320926-modpe-script-0-10-0-gui-alternate-furnace-power
 
 **Instant Structure Mod**
+
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2345292-modpe-script-0-10-gui-update-detection-38
+
+**Mo' Crafting Recipes Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2393527-modpe-script-mo-crafting-recipes-mod-craft-all
 
 
 ### Permissions
