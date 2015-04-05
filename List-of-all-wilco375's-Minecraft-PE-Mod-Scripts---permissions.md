@@ -130,6 +130,10 @@ http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/23
 
 http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2393527-modpe-script-mo-crafting-recipes-mod-craft-all
 
+**Wizard Staff Mod**
+
+http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2395229-modpe-script-gui-and-particles-wizard-staff-mod
+
 
 ### Permissions
 **For youtubers**
